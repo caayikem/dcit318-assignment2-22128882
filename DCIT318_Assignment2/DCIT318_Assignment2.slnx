@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="abstractClassesAndMethods/abstractClassesAndMethods.csproj" Id="ce6f3d39-9fd1-424f-b3ab-087e39e3a3a7" />
   <Project Path="inheritanceAndMethodOverriding/inheritanceAndMethodOverriding.csproj" />
 </Solution>
