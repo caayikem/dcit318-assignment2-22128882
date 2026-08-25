@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="abstractClassesAndMethods/abstractClassesAndMethods.csproj" Id="ce6f3d39-9fd1-424f-b3ab-087e39e3a3a7" />
   <Project Path="inheritanceAndMethodOverriding/inheritanceAndMethodOverriding.csproj" />
+  <Project Path="interfaces/interfaces.csproj" Id="4bc2cf99-a162-4ffb-a490-f2e429cea653" />
 </Solution>
